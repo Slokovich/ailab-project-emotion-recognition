@@ -95,3 +95,11 @@ A simple demo showcases the model in action:
 
 * **Dataset:** FER-2013 (Kaggle).
 * **Architecture:** VGG16 (used as the backbone in this work).
+
+---
+
+## 📄 Documentation
+
+For further details on the model architecture, FER-2013 dataset preprocessing, hyperparameter tuning, confusion matrix analysis, and the real-time demo, check out the full project report:
+
+👉 **[Project Report — Facial Emotion Recognizer on VGG16 (PDF)](https://drive.google.com/file/d/1KgyPD8m4rpfUzA1JfxnDoTe7FaEsWAGA/view?usp=sharing)**
